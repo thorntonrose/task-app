@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Setup project structure",
+    "details": "Create the basic folder structure and configuration files",
+    "creator": "1",
+    "creatorName": "Admin User",
+    "completed": true,
+    "createdAt": "2025-08-24T21:23:09.484Z",
+    "order": 1
+  },
+  {
+    "id": "2",
+    "title": "Implement authentication",
+    "details": "Add user login and JWT token management",
+    "creator": "1",
+    "creatorName": "Admin User",
+    "completed": false,
+    "createdAt": "2025-08-24T21:23:09.484Z",
+    "order": 2
+  },
+  {
+    "id": "3",
+    "title": "Create task management UI",
+    "details": "Build the React components for task creation and editing",
+    "creator": "2",
+    "creatorName": "Regular User",
+    "completed": false,
+    "createdAt": "2025-08-24T21:23:09.484Z",
+    "order": 3
+  }
+]
