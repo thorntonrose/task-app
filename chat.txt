@@ -1,0 +1,30 @@
+Build a multi-user task app. Each task has a title, details, creator (user), and a competion status. Tasks can be added, edited, deleted, or marked as completed. The list of tasks can be sorted via drag-and-drop. Completed tasks should be shown in a collapsible section at the bottom of the list.  Users can have a role of user or admin. Task display should include creator (user) name only if the user is an admin. There should be a single-click way to delete all completed tasks.
+
+When I click the arrow to expand the completed tasks section, I get this message:
+Invariant failed: Could not find required context
+    at handleError (http://localhost:3000/static/js/bundle.js:47661:58)
+    at http://localhost:3000/static/js/bundle.js:47680:7
+    at Object.invokeGuardedCallbackDev (http://localhost:3000/static/js/bundle.js:16361:20)
+    at invokeGuardedCallback (http://localhost:3000/static/js/bundle.js:16418:35)
+    at beginWork$1 (http://localhost:3000/static/js/bundle.js:36317:11)
+    at performUnitOfWork (http://localhost:3000/static/js/bundle.js:35565:16)
+    at workLoopSync (http://localhost:3000/static/js/bundle.js:35488:9)
+    at renderRootSync (http://localhost:3000/static/js/bundle.js:35461:11)
+    at performSyncWorkOnRoot (http://localhost:3000/static/js/bundle.js:35153:24)
+    at flushSyncCallbacks (http://localhost:3000/static/js/bundle.js:23154:26)
+
+The app server is not running.
+
+Update the server to use a PostgreSQL database for data storage.
+
+... "Failed to fetch tasks" ...
+
+If I create a task, I get the message "Failed to create task".
+
+... "Invalid token" ...
+
+Drag and drop to order tasks does not work. Dragging just hightlights text.
+
+Drag and drop to order tasks still does not work, and now delete also does not work.
+
+Delete is fixed. Drag and drop to sort/reorder still does not work.
